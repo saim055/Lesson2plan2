@@ -1,0 +1,34 @@
+services:
+  # Lesson Planner Web Service
+  - type: web
+    name: lesson-planner
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: GROQ_API_KEY
+        sync: false
+    
+    # Health check endpoint
+    healthCheckPath: /api/test
+    
+    # Auto-deploy from main branch
+    autoDeploy: true
+    
+    # Build and runtime settings
+    buildFilter:
+      paths:
+        - "!node_modules/**"
+        - "!uploads/**"
+        - "!*.tmp"
+    
+    # Disk space for file uploads
+    disk:
+      name: lesson-planner-disk
+      mountPath: /opt/render/project/src/uploads
+      sizeGB: 1

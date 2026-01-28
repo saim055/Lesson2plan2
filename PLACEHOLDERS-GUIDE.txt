@@ -1,0 +1,107 @@
+# 📋 EXACT PLACEHOLDERS NEEDED
+
+## **🎯 Your Word Template Must Have These Placeholders:**
+
+Your server expects these EXACT placeholder names in your Word template:
+
+### **📅 Basic Information:**
+- `{$date}` - Lesson date
+- `{$semester}` - Semester (1 or 2)
+- `{$grade}` - Grade level
+- `{$subject}` - Subject name
+- `{$topic}` - Lesson topic
+- `{$period}` - Period number
+- `{$value}` - Monthly value (auto-filled)
+
+### **🎯 Learning Objectives:**
+- `{$objective1}` - First learning objective
+- `{$objective2}` - Second learning objective  
+- `{$objective3}` - Third learning objective
+
+### **👥 Differentiated Outcomes:**
+- `{$outcomeAll}` - Outcome for all students
+- `{$outcomeMost}` - Outcome for most students
+- `{$outcomeSome}` - Outcome for some students
+
+### **📚 Content:**
+- `{$standardText}` - Standards alignment text
+- `{$vocabulary}` - Vocabulary words (joined with \n)
+- `{$resources}` - Required resources (joined with \n)
+- `{$skills}` - Skills (joined with , )
+
+### **🏫 Lesson Activities:**
+- `{$starter}` - 5-minute starter activity
+- `{$teaching}` - 10-minute teaching component
+- `{$coopUpper}` - Upper cooperative task
+- `{$coopAverage}` - Average cooperative task
+- `{$coopSupport}` - Support cooperative task
+- `{$indepUpper}` - Upper independent task
+- `{$indepAverage}` - Average independent task
+- `{$indepSupport}` - Support independent task
+- `{$plenary}` - 5-minute plenary
+
+### **🌍 Cross-Curricular:**
+- `{$myIdentity}` - My Identity content
+- `{$moralEducation}` - Moral Education content
+- `{$steam}` - STEAM connections
+- `{$linksToSubjects}` - Links to other subjects
+- `{$environment}` - Environment/sustainability content
+
+### **🏠 Identity Fields:**
+- `{$identityDomain}` - Identity domain
+- `{$identityElement}` - Identity element
+- `{$identityDescription}` - Identity description
+- `{$alnObjectives}` - ALN objectives (for gifted students)
+
+### **🌍 Real-World:**
+- `{$realWorld}` - Real-world application
+
+---
+
+## **📝 How to Create Your Template:**
+
+1. **Open Word document**
+2. **Insert these placeholders** exactly as shown above
+3. **Format nicely** with tables, headings, etc.
+4. **Save as** `LESSON PLAN TEMPLATE.docx`
+5. **Place in same folder** as server.js
+
+---
+
+## **✅ Critical Notes:**
+
+- **Use EXACT placeholder names** (including {$ and })
+- **Case-sensitive** - must match exactly
+- **No spaces** in placeholder names
+- **Server will replace** these with AI-generated content
+
+---
+
+## **🎯 Template Structure Example:**
+
+```
+LESSON PLAN - AL ADHWA PRIVATE SCHOOL
+
+Date: {$date}
+Semester: {$semester}
+Grade: {$grade}
+Subject: {$subject}
+Topic: {$topic}
+Period: {$period}
+
+LEARNING OBJECTIVES:
+{$objective1}
+{$objective2}
+{$objective3}
+
+DIFFERENTIATED OUTCOMES:
+All: {$outcomeAll}
+Most: {$outcomeMost}
+Some: {$outcomeSome}
+
+[Continue with all other placeholders...]
+```
+
+---
+
+**🎉 Save your Word template with these exact placeholders and your system will work perfectly!**

@@ -1,0 +1,65 @@
+# 📋 SIMPLE PLACEHOLDERS FOR YOUR WORD TEMPLATE
+
+## **🎯 Exact Placeholders Your Server Expects:**
+
+Just use these simple placeholders in your Word template:
+
+### **📅 Basic Information:**
+- {date} - Lesson date
+- {semester} - Semester (1 or 2)
+- {grade} - Grade level
+- {subject} - Subject name
+- {topic} - Lesson topic
+- {period} - Period number
+- {value} - Monthly value
+
+### **🎯 Learning Objectives:**
+- {objective1} - First objective
+- {objective2} - Second objective
+- {objective3} - Third objective
+
+### **👥 Differentiated Outcomes:**
+- {outcomeAll} - All students outcome
+- {outcomeMost} - Most students outcome
+- {outcomeSome} - Some students outcome
+
+### **📚 Content:**
+- {standardText} - Standards alignment
+- {vocabulary} - Vocabulary words
+- {resources} - Required resources
+- {skills} - Skills to develop
+- {starter} - Starter activity
+- {teaching} - Teaching component
+
+### **🏫 Activities:**
+- {coopUpper} - Upper cooperative task
+- {coopAverage} - Average cooperative task
+- {coopSupport} - Support cooperative task
+- {indepUpper} - Upper independent task
+- {indepAverage} - Average independent task
+- {indepSupport} - Support independent task
+- {plenary} - Plenary activity
+
+### **🌍 Cross-Curricular:**
+- {myIdentity} - My Identity content
+- {moralEducation} - Moral Education
+- {steam} - STEAM connections
+- {linksToSubjects} - Links to other subjects
+- {environment} - Environment content
+
+### **🏠 Identity Fields:**
+- {identityDomain} - Identity domain
+- {identityElement} - Identity element
+- {identityDescription} - Identity description
+- {alnObjectives} - ALN objectives (gifted)
+
+### **🌍 Real-World:**
+- {realWorld} - Real-world application
+
+---
+
+## **✅ That's It!**
+
+**Just use {placeholder} format** - no dollar signs, no spaces, exactly as shown above.
+
+Your server will automatically replace these with AI-generated content! 🚀
